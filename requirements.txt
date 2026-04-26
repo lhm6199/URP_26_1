@@ -1,0 +1,28 @@
+# Core runtime for LLaDA KV tests.
+# For a CUDA-specific PyTorch wheel, install torch from https://pytorch.org first,
+# then run: pip install -r requirements.txt
+torch>=2.2.0
+transformers>=4.38.2,<5
+accelerate>=0.34.2
+safetensors>=0.4.2
+sentencepiece
+numpy
+tqdm
+regex
+packaging
+huggingface_hub
+hf_transfer
+hf_xet
+einops
+
+# Evaluation harness dependencies used by llada_kv_test/eval_llada.py.
+lm_eval==0.4.8
+datasets
+antlr4-python3-runtime==4.11
+math_verify
+sympy
+pydantic>=2.10,<3
+
+# Plotting dependencies used by test_motivation.py and plot_kv_matrix.py.
+matplotlib
+seaborn
